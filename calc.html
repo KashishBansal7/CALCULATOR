@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="calc.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculer</title>
+</head>
+<body>
+    <div id="container">
+        <h1>CALCULATOR</h1>
+        <div id="ip"></div>
+    
+            <button class="btn" onclick="typee(1)">1</button>
+            <button class="btn" onclick="typee(2)">2</button>
+            <button class="btn" onclick="typee(3)">3</button>
+            <button class="btn spl" onclick="typee('+')">+</button>
+            <br>
+            <button class="btn" onclick="typee(4)">4</button>
+            <button class="btn" onclick="typee(5)">5</button>
+            <button class="btn" onclick="typee(6)">6</button>
+            <button class="btn spl" onclick="typee('-')">-</button>
+            <br>
+            <button class="btn" onclick="typee(7)">7</button>
+            <button class="btn" onclick="typee(8)">8</button>
+            <button class="btn" onclick="typee(9)">9</button>
+            <button class="btn spl" onclick="typee('*')">*</button>
+            <br>
+            <button class="btn spl rpl" onclick="typee('C')">C</button>
+            <button class="btn spl" onclick="typee(0)">0</button>
+            <button class="btn spl" onclick="ans()">=</button>
+            <button class="btn spl" onclick="typee('/')">/</button>
+        
+
+    </div>
+    <script>
+        let input = document.getElementById("ip");
+input.textContent = "";
+str="";
+function typee(num){
+    if(num=="C"){
+        input.textContent = "";
+        return
+
+    } 
+    input.textContent += num;
+    str+=num;
+}
+function ans(){
+    let ans = eval(str);
+    input.textContent = ans;
+}
+    </script>
+</body>
+</html>
